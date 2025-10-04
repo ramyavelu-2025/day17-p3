@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>👨‍💼 Employee Task Tracker</title>
+  <style>
+    body { font-family: Arial, sans-serif; padding: 20px; background: #f4f6f9; }
+    .container { background: white; padding: 20px; border-radius: 10px; box-shadow: 0 2px 6px rgba(0,0,0,0.1); max-width: 700px; margin: auto; }
+    h2 { color: #2c3e50; }
+    input, button { padding: 8px; margin: 5px; }
+    button { cursor: pointer; background: #3498db; color: white; border: none; border-radius: 5px; }
+    button:hover { background: #2980b9; }
+    pre { background: #ecf0f1; padding: 10px; border-radius: 5px; white-space: pre-wrap; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2> Employee Task Tracker</h2>
+
+    <label>Task ID: <input type="number" id="taskId"></label><br>
+    <label>Description: <input type="text" id="taskDesc"></label><br>
+    <label>Priority: 
+      <select id="taskPriority">
+        <option value="1">High</option>
+        <option value="2">Medium</option>
+        <option value="3">Low</option>
+      </select>
+    </label><br>
+
+    <button onclick="assignTask()">Assign Task</button>
+    <button onclick="completeTask()">Complete Task</button>
+    <button onclick="getPendingTasks()">Get Pending Tasks</button>
+    <button onclick="mergeTasks()">Merge Sample Employee Tasks</button>
+    <button onclick="showAllTasks()">Show All Tasks</button>
+
+    <h3>Output:</h3>
+    <pre id="output"></pre>
+  </div>
+
+  <script src="./p3.js"></script>
+</body>
+</html>
